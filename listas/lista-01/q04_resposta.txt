@@ -1,5 +1,5 @@
 Lista 01 — Questão 04: Rastreamento de Loop
-Aluno: (seu nome)
+Aluno: Thauan dos Santos 
 Data:  (data)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -19,3 +19,14 @@ SUA RESPOSTA:
 
 (escreva aqui com suas próprias palavras)
 
+i   total 
+1     1
+2     1
+3     4
+4     4
+5     9
+
+O código percorre os números de 1 até 5 e soma apenas os números ímpares (1, 3 e 5). 
+Assim, faz o cálculo:
+1 + 3 + 5 = 9
+Portanto, o programa calcula a soma dos números ímpares no intervalo de 1 a 5.

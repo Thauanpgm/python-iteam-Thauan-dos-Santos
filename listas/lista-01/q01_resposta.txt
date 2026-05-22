@@ -1,5 +1,5 @@
 Lista 01 — Questão 01: Modelo de Memória
-Aluno: (seu nome)
+Aluno: (Thauan dos Santos)
 Data:  (data)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -18,6 +18,8 @@ Código:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
-
-(escreva aqui com suas próprias palavras)
-
+ b afeta a porque as duas variáveis apontam para a mesma lista. Quando fazemos b.append(40), a lista de a também é modificada.
+Já c foi criada com a.copy(), que faz uma cópia da lista. Por isso, ao adicionar 99 em c, apenas c é alterada.
+a = [10, 20, 30, 40]
+b = [10, 20, 30, 40]
+c = [10, 20, 30, 40, 99]

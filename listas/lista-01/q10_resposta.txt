@@ -1,5 +1,5 @@
 Lista 01 — Questão 10: Análise Crítica de Código
-Aluno: (seu nome)
+Aluno: Thauan dos Santos 
 Data:  (data)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -19,5 +19,12 @@ Dica: há um problema em: (1) definição da função, (2) como o loop é escrit
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
-
+Parâmetro padrão mutável (alunos=[])
+- Usar listas como valor padrão pode causar comportamentos inesperados, pois a mesma lista é reutilizada entre chamadas da função.
+- O correto é usar None e criar uma nova lista dentro da função.
+Uso de range(len(alunos))
+- O loop percorre índices e torna o código menos legível.
+- É mais Pythonico iterar diretamente pelos elementos da lista com for aluno in alunos:.
+Construção da lista com aprovados = aprovados + [...]
+- Essa operação cria uma nova lista a cada repetição, sendo menos eficiente.
+- O método append() adiciona elementos diretamente à lista existente, consumindo menos recursos e deixando o código mais claro.

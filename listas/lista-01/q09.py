@@ -1,5 +1,5 @@
 # Lista 01 — Questão 09: EAFP vs LBYL
-# Aluno: (seu nome)
+# Aluno: Thauan dos Santos Machado
 # Data:  (data)
 
 # ── Enunciado ───────────────────────────────────────────────────────────────
@@ -14,3 +14,9 @@
 # Em q09_resposta.txt: explique o que significa EAFP e qual versão é mais Pythônica.
 
 # ── Sua solução abaixo ──────────────────────────────────────────────────────
+
+def dividir(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return None

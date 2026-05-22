@@ -1,7 +1,7 @@
 # Explicação — Desafio 01
 
-**Aluno:** _(seu nome)_  
-**Data:** _(data)_
+**Aluno:** _(Thauan dos Santos Machado)_  
+**Data:** _(19/05/2026)_
 
 ---
 

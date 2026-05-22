@@ -1,5 +1,5 @@
 Lista 01 — Questão 02: Tipos e Conversão
-Aluno: (seu nome)
+Aluno: Thauan dos Santos
 Data:  (data)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -16,6 +16,13 @@ Responda por raciocínio ANTES de executar. Depois confirme no REPL.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
+A divisão com / sempre retorna um número decimal (float). Já // faz divisão inteira. A função int() remove a parte decimal. 
+Uma lista vazia resulta em False quando convertida para bool. 
+A string "False" resulta em True porque não está vazia. Por fim, str(True) gera a string "True", então a comparação é verdadeira.
 
-(escreva aqui com suas próprias palavras)
-
+10 / 2 → tipo: float | valor: 5.0
+10 // 2 → tipo: int | valor: 5
+int(3.9) → tipo: int | valor: 3
+bool([]) → tipo: bool | valor: False
+bool("False") → tipo: bool | valor: True
+str(True) == "True" → tipo: bool | valor: True

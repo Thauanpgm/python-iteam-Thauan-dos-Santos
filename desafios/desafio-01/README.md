@@ -13,7 +13,7 @@ Crie um arquivo chamado `solucao.py`. Usando `print()` e `input()`, construa um 
 2. Calcule e exiba sua idade.
 3. Exiba seus hobbies principais.
 
----
+--- 
 
 ## Pergunta Obrigatória (responda em `explicacao.md`)
 
