@@ -16,7 +16,7 @@ nome = input("Nome completo: ")
 cpf = input("CPF: ")
 altura = float(input("Altura(em metros): "))
 
-try:
+try: 
     ano_nascimento = int(input("Ano de nascimento: "))
 
     idade = 2026 - ano_nascimento

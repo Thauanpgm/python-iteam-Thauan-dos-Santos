@@ -14,5 +14,17 @@ Para cada cenário, indique a estrutura mais adequada (list/tuple/dict/set) e ju
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+a) Coordenadas de uma cidade → tuple
+Porque latitude e longitude são valores fixos e não precisam ser alterados.
 
+b) CPFs de usuários que já votaram → set
+Porque o set não permite valores duplicados, ajudando a evitar votos repetidos.
+
+c) Código de produto → preço → dict
+Porque o dicionário permite relacionar uma chave (código) a um valor (preço).
+
+d) Notas de um aluno → list
+Porque a lista pode crescer ao longo do semestre com novas notas.
+
+e) Dias úteis da semana → tuple
+Porque os dias úteis são valores fixos e não precisam mudar.

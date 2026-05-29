@@ -1,5 +1,5 @@
 Lista 02 — Questão 01: Rastreamento — Lista e Dicionário
-Aluno: (seu nome)
+Aluno: (Thauan dos Santos)
 Data:  (data)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -17,5 +17,14 @@ Depois execute e confirme.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
 
+1 - Dados 
+"nome": "Ana", 
+"notas": [8.0, 7.5, 9.0, 6.5], 
+"media": 7.75
+
+2 - média
+media = 7.75
+
+3- chaves
+chaves = ["nome", "notas", "media"]

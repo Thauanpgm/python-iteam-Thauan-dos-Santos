@@ -12,5 +12,12 @@ Leia a classe ContaBancaria do enunciado e responda SEM executar:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+(a) `self.saldo` representa o saldo da conta bancária. O `self` é usado para guardar o valor dentro do objeto, permitindo que ele continue existindo após o método terminar. Uma variável local seria perdida ao final da função.
+
+(b) Se `conta.sacar(2000)` for chamado com saldo igual a `500`, o saque não deve acontecer porque o saldo é insuficiente. O programa normalmente exibiria uma mensagem informando que não há saldo disponível.
+
+(c) def __str__(self):
+    return f"Conta: {self.numero_conta} | Saldo: R${self.saldo:.2f}"
+
+
 

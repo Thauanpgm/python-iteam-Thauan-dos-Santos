@@ -22,5 +22,22 @@ Explique a regra de escopo (LEGB) que determina cada resultado.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SUA RESPOSTA:
 
-(escreva aqui com suas próprias palavras)
+O print (a) imprime:
+enclosing
+Porque a função interna() procura a variável x e encontra primeiro no escopo da função externa().
 
+O print (b) também imprime:
+enclosing
+Porque dentro da função externa(), a variável x vale "enclosing".
+
+O print (c) imprime:
+global
+Porque fora das funções, o Python usa a variável global x.
+
+A regra LEGB significa que o Python procura variáveis nesta ordem:
+Local
+Enclosing
+Global
+Built-in
+
+Por isso, a função interna() encontrou primeiro a variável do escopo enclosing.

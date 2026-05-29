@@ -7,15 +7,20 @@
 
 ## O que meu programa faz
 
-_(Descreva em suas palavras o que cada parte do código faz. Não copie o enunciado — explique como você pensou na solução.)_
+_(O programa pede o ano de nascimento do usuário e calcula sua idade usando o ano atual. Depois, mostra a idade na tela.)_
 
----
+_(Primeiro foi utilizado input() para receber os dados, depois o valor foi convertido para número para permitir o cálculo matemático.)_
 
 ## Resposta à Pergunta Obrigatória
 
 > Por que é necessário converter o resultado do `input()` antes de calcular a idade? O que acontece se não converter?
 
-_(Sua resposta aqui — use suas próprias palavras. Pode incluir exemplos de código se ajudar a explicar.)_
+_(É necessário converter o valor do input() porque ele sempre retorna texto (string). Para fazer contas matemáticas, precisamos transformar o valor em número usando int().)_
+
+_(Se não converter, o programa pode dar erro ao tentar fazer a subtração entre texto e número.)_
+
+_(ano = input("Digite o ano: ")_
+_(idade = 2026 - ano)_
 
 ---
 

@@ -20,11 +20,11 @@ while True:
 
     erros = []
 
-    # Verifica tamanho mínimo
+    
     if len(senha) < 8:
         erros.append("A senha deve ter pelo menos 8 caracteres.")
 
-    # Verifica se há pelo menos um dígito
+    
     tem_digito = False
     for caractere in senha:
         if caractere.isdigit():

@@ -15,7 +15,12 @@ _(Descreva em suas palavras o que cada parte do código faz.)_
 
 > Por que separar as funções em um arquivo diferente do `solucao.py`? O que muda no projeto quando você tem 50 funções em vez de 3?
 
-_(Sua resposta aqui — use suas próprias palavras.)_
+# Explicação
+
+Separar as funções em outro arquivo deixa o código mais organizado e facilita a reutilização. O `solucao.py` fica responsável apenas pela execução do programa.
+
+Com poucas funções isso já ajuda, mas com 50 funções a organização se torna essencial, pois o projeto fica mais fácil de manter e entender.
+
 
 ---
 

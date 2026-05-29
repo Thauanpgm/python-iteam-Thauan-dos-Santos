@@ -22,7 +22,7 @@ def maior_nota(notas):
         if nota > maior:
             maior = nota # correção do bug
     return maior
-print(maior_nota[7.5,9.0,6.0,8.5])
+print(maior_nota([7.5,9.0,6.0,8.5]))
 
 # O bug estava na linha "maior == nota".
 # O operador "==" apenas compara valores e retorna True ou False,
