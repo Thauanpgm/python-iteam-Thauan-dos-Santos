@@ -13,10 +13,6 @@
 
 # ── Sua solução abaixo ──────────────────────────────────────────────────────
 
-# =========================
-# Arquivo: q09.py
-# =========================
-
 class Produto:
     def __init__(self, nome, preco, estoque):
         self.nome = nome
